@@ -28,7 +28,7 @@ Charts, and an interactive dashboard.
 -   Handled missing Payment Mode values.
 -   Formatted dates and numerical values.
 
-![Data Cleaning](Data_Cleaning.png)
+![Data Cleaning](Screenshots/Data_Cleaning.png)
 
 ## 5. Excel Formulas & Functions
 
@@ -41,36 +41,36 @@ Charts, and an interactive dashboard.
 -   VLOOKUP, XLOOKUP
 -   INDEX & MATCH
 
-![Excel Formulas](Excel_Formulas.png)
-![Product Master](Product_Master.png)
+![Excel Formulas](Screenshots/Excel_Formulas.png)
+![Product Master](Screenshots/Product_Master.png)
 
 ## 6. Pivot Table Analysis
 
 ### 6.1 Monthly Sales Analysis
 
-![Monthly Sales](Monthly_Sales.png)
+![Monthly Sales](Screenshots/Monthly_Sales.png)
 
 ### 6.2 Category-wise Sales Analysis
 
-![Category Sales](Category_Sales.png)
+![Category Sales](Screenshots/Category_Sales.png)
 
 ### 6.3 Region-wise Sales Analysis
 
-![Region Sales](Region_Sales.png)
+![Region Sales](Screenshots/Region_Sales.png)
 
 ### 6.4 Product-wise Sales Analysis
 
-![Product Sales](Product_Sales.png)
+![Product Sales](Screenshots/Product_Sales.png)
 
 ### 6.5 Payment Mode-wise Sales Analysis
 
-![Payment Mode Sales](Payment_Mode_Sales.png)
+![Payment Mode Sales](Screenshots/Payment_Mode_Sales.png)
 
 ## 7. Interactive Dashboard
 
 The dashboard provides an overview of retail sales performance.
 
-![Dashboard](Dashboard.png)
+![Dashboard](Screenshots/Dashboard.png)
 
 ### KPI Cards
 
