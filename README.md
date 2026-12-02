@@ -42,7 +42,7 @@ Charts, and an interactive dashboard.
 -   INDEX & MATCH
 
 ![Excel Formulas](Excel_Formulas.png)
-![Product Master](Screenshot/Product_Master.png)
+![Product Master](Product_Master.png)
 
 ## 6. Pivot Table Analysis
 
